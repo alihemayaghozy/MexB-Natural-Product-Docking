@@ -1,0 +1,7 @@
+CNP0310590.1 hERG/KCNH2 CROSS-VALIDATION
+================================================================================
+ChEMBL ID: CHEMBL465837
+Total activities recovered: 0
+hERG-related hits: 0
+
+NO hERG/KCNH2-related activity was identified among the recovered ChEMBL activity records.

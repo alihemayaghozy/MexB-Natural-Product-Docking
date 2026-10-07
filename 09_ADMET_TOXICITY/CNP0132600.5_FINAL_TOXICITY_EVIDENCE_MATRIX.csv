@@ -1,0 +1,23 @@
+compound_id,endpoint,category,prediction,interpretation
+CNP0132600.5,AMES,toxicity,0.43497878313064575,Computational toxicity prediction; not experimental confirmation.
+CNP0132600.5,Carcinogens_Lagunin,toxicity,0.04205216467380524,Computational toxicity prediction; not experimental confirmation.
+CNP0132600.5,ClinTox,toxicity,0.2696739733219147,Computational toxicity prediction; not experimental confirmation.
+CNP0132600.5,DILI,toxicity,0.26268768310546875,Computational toxicity prediction; not experimental confirmation.
+CNP0132600.5,LD50_Zhu,toxicity,2.056293249130249,Model-derived acute-toxicity estimate; interpret according to model definition and units.
+CNP0132600.5,Skin_Reaction,toxicity,0.538939356803894,Computational toxicity prediction; not experimental confirmation.
+CNP0132600.5,hERG,toxicity,0.7408221960067749,Computational hERG prediction; requires experimental confirmation.
+CNP0132600.5,NR-AR,mechanistic_toxicity,0.13390548527240753,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,NR-AR-LBD,mechanistic_toxicity,0.029382193461060524,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,NR-AhR,mechanistic_toxicity,0.13986101746559143,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,NR-Aromatase,mechanistic_toxicity,0.07307113707065582,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,NR-ER,mechanistic_toxicity,0.18117257952690125,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,NR-ER-LBD,mechanistic_toxicity,0.05295248702168465,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,NR-PPAR-gamma,mechanistic_toxicity,0.009303582832217216,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,SR-ARE,mechanistic_toxicity,0.19527481496334076,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,SR-ATAD5,mechanistic_toxicity,0.026263471692800522,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,SR-HSE,mechanistic_toxicity,0.03995003551244736,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,SR-MMP,mechanistic_toxicity,0.13840138912200928,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,SR-p53,mechanistic_toxicity,0.03104476071894169,Mechanistic toxicity prediction; requires experimental confirmation.
+CNP0132600.5,PAINS_alert,structural_alert,0.0,Structural alert; not equivalent to biological toxicity.
+CNP0132600.5,BRENK_alert,structural_alert,0.0,Structural alert; not equivalent to biological toxicity.
+CNP0132600.5,NIH_alert,structural_alert,0.0,Structural alert; not equivalent to biological toxicity.

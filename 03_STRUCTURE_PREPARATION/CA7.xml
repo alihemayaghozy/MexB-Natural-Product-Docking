@@ -1,0 +1,630 @@
+<?xml version="1.0" ?>
+<autodock_gpu>
+	<version>v1.6-release</version>
+	<arguments>--lfile CA7.pdbqt --ffile RedockNative.maps.fld --nrun 50</arguments>
+	<grid>RedockNative.maps.fld</grid>
+	<ligand>CA7.pdbqt</ligand>
+	<seed>1790184535 6623</seed>
+	<ls_method>ad</ls_method>
+	<autostop>yes</autostop>
+	<heuristics>yes</heuristics>
+	<run_requested>50</run_requested>
+	<runs>
+		<run id="33">
+			<free_NRG_binding>   -7.75</free_NRG_binding>
+			<final_intermol_NRG> -13.71</final_intermol_NRG>
+			<internal_ligand_NRG>-7.99</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>9.540821 11.799692 7.761446</tran0>
+			<axisangle0>0.59087815 -0.68751575 0.42211978 260.407990</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>342.939941 160.208374 33.887100 202.226303 119.064629 29.813639 116.491669 350.640930 356.506409 221.885391 48.631310 32.340782 23.287739 337.108826 33.228313 32.375420 75.128769 313.001740 125.066223 355.710297
+			</dihe0>
+		</run>
+		<run id="34">
+			<free_NRG_binding>   -7.60</free_NRG_binding>
+			<final_intermol_NRG> -13.57</final_intermol_NRG>
+			<internal_ligand_NRG>-8.04</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>10.521617 14.919644 10.860888</tran0>
+			<axisangle0>-0.52876637 0.41620980 0.73971314 4.783131</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>342.521301 159.495880 29.020639 209.385864 124.609955 41.082012 107.506737 351.913727 0.135413 217.178711 45.785465 357.807953 0.446289 331.149017 322.231049 202.153809 122.474182 251.621170 301.199921 329.093109
+			</dihe0>
+		</run>
+		<run id="26">
+			<free_NRG_binding>   -7.45</free_NRG_binding>
+			<final_intermol_NRG> -13.42</final_intermol_NRG>
+			<internal_ligand_NRG>-8.04</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>9.272403 7.354541 5.183872</tran0>
+			<axisangle0>0.66753782 -0.49318870 0.55781553 107.874222</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>62.161068 289.752350 18.658453 205.564529 92.464966 354.286560 327.094849 5.542902 359.725861 204.021881 32.965218 129.503510 299.001526 172.670059 300.246277 241.681122 222.483200 237.654877 345.601776 214.589752
+			</dihe0>
+		</run>
+		<run id="4">
+			<free_NRG_binding>   -7.32</free_NRG_binding>
+			<final_intermol_NRG> -13.28</final_intermol_NRG>
+			<internal_ligand_NRG>-8.01</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>6.903400 13.081975 12.770370</tran0>
+			<axisangle0>-0.38954210 0.91195275 0.12883761 106.655838</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>137.214432 91.400551 21.818781 210.169312 123.438812 50.104824 106.700081 354.870514 5.467147 210.152695 40.662395 343.219299 347.334717 313.868927 350.631104 118.843437 315.660858 359.556610 151.720047 314.347046
+			</dihe0>
+		</run>
+		<run id="23">
+			<free_NRG_binding>   -7.31</free_NRG_binding>
+			<final_intermol_NRG> -13.28</final_intermol_NRG>
+			<internal_ligand_NRG>-8.00</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.812888 15.216731 11.772160</tran0>
+			<axisangle0>-0.19373046 -0.70854318 0.67855366 337.204132</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>137.126648 93.223366 23.129971 208.324448 123.281448 45.565269 111.524208 354.450989 3.348073 211.400742 45.123280 346.424469 319.596008 283.333801 338.057495 254.437363 5.059928 179.652817 355.032318 294.109650
+			</dihe0>
+		</run>
+		<run id="38">
+			<free_NRG_binding>   -7.26</free_NRG_binding>
+			<final_intermol_NRG> -13.22</final_intermol_NRG>
+			<internal_ligand_NRG>-8.18</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>8.438678 11.939355 11.851683</tran0>
+			<axisangle0>0.15090800 0.02698286 0.98817949 36.321705</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>110.983620 89.359642 49.455975 358.602600 108.163063 22.400326 127.770958 339.584961 206.717422 249.009323 204.795837 203.181854 116.386429 17.975399 358.696625 215.206223 306.125031 279.133423 59.869400 53.920242
+			</dihe0>
+		</run>
+		<run id="28">
+			<free_NRG_binding>   -7.20</free_NRG_binding>
+			<final_intermol_NRG> -13.16</final_intermol_NRG>
+			<internal_ligand_NRG>-8.03</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>8.126898 13.424393 9.692757</tran0>
+			<axisangle0>-0.50596774 0.86243845 -0.01402042 69.323196</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>136.071106 97.960045 24.851942 203.105362 118.402794 45.158890 115.118828 354.160919 358.769287 213.049484 42.688202 356.797485 12.519470 8.824654 336.977814 89.243866 349.959656 25.249287 92.065056 291.606018
+			</dihe0>
+		</run>
+		<run id="10">
+			<free_NRG_binding>   -7.13</free_NRG_binding>
+			<final_intermol_NRG> -13.09</final_intermol_NRG>
+			<internal_ligand_NRG>-8.16</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>10.910054 13.290173 11.538655</tran0>
+			<axisangle0>-0.87786476 -0.41547722 -0.23818512 3.866105</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>64.868690 82.857880 14.055150 359.851105 97.574638 23.753540 128.930283 334.147461 201.356720 252.405060 51.215057 189.180328 106.619408 55.381969 330.179962 224.068420 338.500671 287.588287 327.479218 68.104759
+			</dihe0>
+		</run>
+		<run id="37">
+			<free_NRG_binding>   -7.08</free_NRG_binding>
+			<final_intermol_NRG> -13.05</final_intermol_NRG>
+			<internal_ligand_NRG>-8.02</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>8.994311 9.862428 11.680451</tran0>
+			<axisangle0>0.26528225 0.13418725 0.95478747 61.365231</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>165.632156 93.567459 19.970907 218.544281 90.802574 39.900108 123.564667 3.508376 357.858978 206.487991 31.419102 230.942902 42.604862 354.262238 249.616302 147.139587 108.515091 273.209290 191.433487 351.577484
+			</dihe0>
+		</run>
+		<run id="17">
+			<free_NRG_binding>   -7.08</free_NRG_binding>
+			<final_intermol_NRG> -13.04</final_intermol_NRG>
+			<internal_ligand_NRG>-8.24</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>9.873036 12.077866 8.886631</tran0>
+			<axisangle0>0.73717583 -0.38868157 -0.55271912 332.101196</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>115.882500 86.254082 48.603127 212.503967 107.185570 28.734615 122.527397 340.216461 208.371216 250.204590 205.776276 208.351349 74.597473 222.378403 282.489075 56.040314 179.046860 11.128148 21.632515 41.203590
+			</dihe0>
+		</run>
+		<run id="45">
+			<free_NRG_binding>   -6.97</free_NRG_binding>
+			<final_intermol_NRG> -12.94</final_intermol_NRG>
+			<internal_ligand_NRG>-8.29</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>10.691153 12.668295 11.518219</tran0>
+			<axisangle0>-0.13164631 -0.26429225 -0.95541554 325.606018</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>121.132729 80.219086 48.912510 226.765671 88.284279 17.572842 125.829117 339.583832 211.781860 244.459717 202.278488 98.746223 9.732700 53.371586 343.664154 358.323700 14.342651 323.683167 206.179260 27.795202
+			</dihe0>
+		</run>
+		<run id="6">
+			<free_NRG_binding>   -6.95</free_NRG_binding>
+			<final_intermol_NRG> -12.91</final_intermol_NRG>
+			<internal_ligand_NRG>-9.68</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>9.934852 8.216909 6.493480</tran0>
+			<axisangle0>0.71921711 -0.50417578 0.47805180 97.323143</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>128.255035 82.093552 13.239390 209.317459 89.521057 67.530052 117.503227 2.663303 10.829180 203.486664 31.536314 112.769661 317.381744 117.188698 301.550110 290.488464 217.001526 233.990799 8.120582 223.873383
+			</dihe0>
+		</run>
+		<run id="46">
+			<free_NRG_binding>   -6.95</free_NRG_binding>
+			<final_intermol_NRG> -12.91</final_intermol_NRG>
+			<internal_ligand_NRG>-9.34</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>13.768493 8.519129 -1.387485</tran0>
+			<axisangle0>0.57568295 0.65770873 -0.48580692 296.730469</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>117.955162 72.189201 16.703773 207.595917 99.915825 95.705315 93.642662 358.973846 24.919256 201.896484 31.496031 209.549057 79.772949 268.201691 137.256912 54.990913 177.708267 298.590485 353.211365 309.113037
+			</dihe0>
+		</run>
+		<run id="22">
+			<free_NRG_binding>   -6.91</free_NRG_binding>
+			<final_intermol_NRG> -12.88</final_intermol_NRG>
+			<internal_ligand_NRG>-9.65</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>14.692031 10.783042 0.851553</tran0>
+			<axisangle0>0.16645374 0.92448685 -0.34295368 286.963196</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>123.881706 76.368805 19.962130 205.745209 87.167213 58.350075 113.611290 359.500671 17.842602 198.505630 31.386616 209.682709 95.727364 249.447372 158.368896 55.892242 200.947083 239.237808 334.519684 321.235535
+			</dihe0>
+		</run>
+		<run id="3">
+			<free_NRG_binding>   -6.89</free_NRG_binding>
+			<final_intermol_NRG> -12.85</final_intermol_NRG>
+			<internal_ligand_NRG>-8.38</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>17.379463 3.069327 12.563245</tran0>
+			<axisangle0>-0.58333126 0.45327491 0.67399295 210.040710</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>109.464500 292.876678 254.861237 25.706541 91.945564 18.401791 119.077560 338.058868 230.463181 230.640350 30.627512 339.716003 73.407021 161.445862 241.237625 306.847748 176.567413 47.478226 230.209167 247.599319
+			</dihe0>
+		</run>
+		<run id="5">
+			<free_NRG_binding>   -6.87</free_NRG_binding>
+			<final_intermol_NRG> -12.84</final_intermol_NRG>
+			<internal_ligand_NRG>-8.43</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.468468 11.797222 7.894727</tran0>
+			<axisangle0>-0.61007364 0.76573627 -0.20361268 62.927757</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>124.710571 82.808952 49.267445 222.951981 88.355873 20.776819 128.005493 340.162964 207.546143 248.470154 203.731812 136.269363 307.972504 304.039703 65.299797 3.667473 47.622589 87.505318 87.660515 220.400787
+			</dihe0>
+		</run>
+		<run id="35">
+			<free_NRG_binding>   -6.82</free_NRG_binding>
+			<final_intermol_NRG> -12.79</final_intermol_NRG>
+			<internal_ligand_NRG>-8.53</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.849501 12.223307 8.543683</tran0>
+			<axisangle0>-0.34837126 0.76053480 -0.54792725 100.453537</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>114.575874 86.391518 49.767719 216.352310 107.246597 28.104149 121.808167 338.783203 208.551178 248.741989 204.191925 134.815216 299.915375 205.520233 149.825897 256.470428 107.468086 298.117828 98.338020 230.858597
+			</dihe0>
+		</run>
+		<run id="39">
+			<free_NRG_binding>   -6.81</free_NRG_binding>
+			<final_intermol_NRG> -12.77</final_intermol_NRG>
+			<internal_ligand_NRG>-9.71</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>10.665759 8.151299 4.760707</tran0>
+			<axisangle0>0.13753357 -0.01627713 0.99036335 51.485931</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>66.432510 81.690689 19.693966 225.145950 89.796692 31.853748 128.479584 333.860565 199.537109 256.385040 31.666767 68.577232 201.031677 223.444412 247.618637 197.208908 285.290985 58.789795 171.892365 276.896484
+			</dihe0>
+		</run>
+		<run id="29">
+			<free_NRG_binding>   -6.78</free_NRG_binding>
+			<final_intermol_NRG> -12.74</final_intermol_NRG>
+			<internal_ligand_NRG>-8.20</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>15.430042 16.172015 13.693312</tran0>
+			<axisangle0>-0.46312503 -0.38627665 0.79768763 275.006592</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>134.964539 100.777710 25.969431 202.530792 135.598831 59.888031 109.496147 354.326721 356.457336 214.196152 64.612503 322.128296 311.943817 25.224285 230.851974 174.800919 338.496429 304.645630 78.293243 235.347870
+			</dihe0>
+		</run>
+		<run id="31">
+			<free_NRG_binding>   -6.76</free_NRG_binding>
+			<final_intermol_NRG> -12.73</final_intermol_NRG>
+			<internal_ligand_NRG>-8.43</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>7.277051 9.843503 11.364416</tran0>
+			<axisangle0>0.70986200 -0.70397084 0.02282530 198.537125</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>113.280174 88.079506 49.232845 209.441208 106.811287 24.529612 125.651405 339.699219 207.783508 248.966751 205.166840 198.010605 133.373505 244.594284 195.743683 253.053223 80.401619 249.862274 41.782803 313.591034
+			</dihe0>
+		</run>
+		<run id="14">
+			<free_NRG_binding>   -6.64</free_NRG_binding>
+			<final_intermol_NRG> -12.60</final_intermol_NRG>
+			<internal_ligand_NRG>-9.40</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>9.032762 7.682265 3.606234</tran0>
+			<axisangle0>0.63875925 -0.69052462 0.33935581 148.814377</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>121.750931 74.594208 18.700506 206.874451 96.982956 64.319633 108.176430 0.103971 21.425097 197.253952 205.238052 212.712555 129.345963 307.242340 10.793241 236.032394 327.506531 311.643799 331.052216 35.974895
+			</dihe0>
+		</run>
+		<run id="20">
+			<free_NRG_binding>   -6.61</free_NRG_binding>
+			<final_intermol_NRG> -12.58</final_intermol_NRG>
+			<internal_ligand_NRG>-9.67</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>15.972641 7.840354 -0.467709</tran0>
+			<axisangle0>-0.91992803 -0.35878327 -0.15813595 49.563553</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>56.853268 86.548775 21.945415 221.869934 89.053307 31.967438 128.533279 332.540222 198.733078 257.901855 28.710173 124.024040 87.990120 193.794556 180.025772 349.800446 343.630829 292.526520 261.238281 228.412262
+			</dihe0>
+		</run>
+		<run id="2">
+			<free_NRG_binding>   -6.59</free_NRG_binding>
+			<final_intermol_NRG> -12.56</final_intermol_NRG>
+			<internal_ligand_NRG>-9.23</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>13.977745 8.824620 0.398180</tran0>
+			<axisangle0>0.24789592 0.78672033 -0.56534833 282.380798</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>71.642395 80.116844 24.259394 219.158325 86.037514 31.510855 128.781830 330.925690 198.543777 258.037659 30.091396 80.909035 190.045609 289.740631 338.455750 126.382378 269.048187 77.961197 89.953323 21.499517
+			</dihe0>
+		</run>
+		<run id="36">
+			<free_NRG_binding>   -6.59</free_NRG_binding>
+			<final_intermol_NRG> -12.55</final_intermol_NRG>
+			<internal_ligand_NRG>-9.48</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>12.192990 9.777050 3.959772</tran0>
+			<axisangle0>0.05054021 -0.22909044 0.97209221 25.699888</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>66.778748 81.973396 23.643339 220.571930 89.260086 32.658993 128.830811 332.138245 197.022903 261.205383 30.421494 124.698936 130.979095 185.771362 273.989410 271.146606 251.957199 359.403351 293.461456 204.075500
+			</dihe0>
+		</run>
+		<run id="42">
+			<free_NRG_binding>   -6.50</free_NRG_binding>
+			<final_intermol_NRG> -12.46</final_intermol_NRG>
+			<internal_ligand_NRG>-9.25</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.740393 9.443994 3.873807</tran0>
+			<axisangle0>-0.07655279 -0.18662092 0.97944490 37.613079</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>66.366325 103.446785 44.771042 206.750687 94.537315 19.887089 125.292427 340.928162 218.052322 241.330887 31.909281 326.563538 1.191828 316.623688 300.660126 39.285763 107.500145 89.705460 161.741684 283.828613
+			</dihe0>
+		</run>
+		<run id="48">
+			<free_NRG_binding>   -6.49</free_NRG_binding>
+			<final_intermol_NRG> -12.46</final_intermol_NRG>
+			<internal_ligand_NRG>-8.30</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>15.168097 9.249121 7.268774</tran0>
+			<axisangle0>-0.20202681 -0.74418780 0.63668650 155.200073</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>120.280815 76.108269 11.566561 206.038269 85.622078 49.007534 125.823906 4.001540 16.240929 197.601242 31.529064 205.700211 356.534729 67.435287 296.176666 299.493591 336.732117 258.337372 228.894943 285.570770
+			</dihe0>
+		</run>
+		<run id="49">
+			<free_NRG_binding>   -6.48</free_NRG_binding>
+			<final_intermol_NRG> -12.45</final_intermol_NRG>
+			<internal_ligand_NRG>-9.49</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>8.339432 7.959519 -0.188368</tran0>
+			<axisangle0>-0.09312584 0.41245887 -0.90620376 287.618958</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>93.174095 92.140114 47.778751 158.997330 83.318672 23.002974 125.644119 338.854370 213.774551 241.545013 31.870272 142.443024 62.559528 229.958038 46.107998 164.611771 280.299866 347.425049 134.526855 298.148041
+			</dihe0>
+		</run>
+		<run id="41">
+			<free_NRG_binding>   -6.44</free_NRG_binding>
+			<final_intermol_NRG> -12.41</final_intermol_NRG>
+			<internal_ligand_NRG>-9.37</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>12.127142 12.097385 1.258659</tran0>
+			<axisangle0>-0.12150670 -0.44020054 0.88964016 0.073862</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>125.863472 80.179008 15.002069 211.938080 85.838509 70.807800 115.500290 4.031616 13.926033 195.810120 32.350578 68.032623 297.563782 197.847153 109.923325 30.869522 124.532448 310.191437 260.554047 212.337860
+			</dihe0>
+		</run>
+		<run id="50">
+			<free_NRG_binding>   -6.44</free_NRG_binding>
+			<final_intermol_NRG> -12.40</final_intermol_NRG>
+			<internal_ligand_NRG>-9.66</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.776369 12.042295 1.665354</tran0>
+			<axisangle0>0.35154304 -0.78848087 0.50469339 12.548951</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>128.071655 82.816284 14.688863 205.850250 88.928596 67.912407 117.345612 3.622093 9.965086 199.744476 32.545143 48.195763 307.494934 175.856125 138.047745 28.017099 54.526157 313.424042 75.684303 266.252106
+			</dihe0>
+		</run>
+		<run id="25">
+			<free_NRG_binding>   -6.38</free_NRG_binding>
+			<final_intermol_NRG> -12.35</final_intermol_NRG>
+			<internal_ligand_NRG>-9.61</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.707643 11.943541 3.257736</tran0>
+			<axisangle0>0.77126807 -0.59140829 0.23533337 30.283884</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>126.477287 80.153175 19.243448 208.972046 91.904533 63.213554 119.511612 2.315461 12.243417 197.497269 32.139431 59.247669 2.405233 84.749435 236.143005 353.842010 171.229965 342.200256 319.630280 203.960602
+			</dihe0>
+		</run>
+		<run id="11">
+			<free_NRG_binding>   -6.37</free_NRG_binding>
+			<final_intermol_NRG> -12.34</final_intermol_NRG>
+			<internal_ligand_NRG>-8.89</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.713164 10.139015 8.538106</tran0>
+			<axisangle0>-0.29361583 0.68861333 0.66302445 54.493385</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>42.864197 112.569641 34.441322 206.052765 92.977448 43.475475 123.929085 348.229279 222.104507 230.998978 31.778950 55.639988 214.355164 8.811567 63.846718 336.366852 213.878204 267.082367 192.149826 47.560204
+			</dihe0>
+		</run>
+		<run id="43">
+			<free_NRG_binding>   -6.32</free_NRG_binding>
+			<final_intermol_NRG> -12.28</final_intermol_NRG>
+			<internal_ligand_NRG>-9.67</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>8.661965 7.900213 5.978961</tran0>
+			<axisangle0>-0.85578688 0.29219176 -0.42691075 272.544342</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>67.451881 80.894768 14.044443 223.291214 84.901047 28.509399 128.499329 335.911835 201.018677 253.680862 30.687832 223.735535 93.238670 115.563164 34.825405 269.138428 49.323570 330.355652 50.346558 195.485855
+			</dihe0>
+		</run>
+		<run id="15">
+			<free_NRG_binding>   -6.30</free_NRG_binding>
+			<final_intermol_NRG> -12.27</final_intermol_NRG>
+			<internal_ligand_NRG>-9.81</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.070331 9.466184 7.808709</tran0>
+			<axisangle0>-0.71160778 0.69217679 -0.12043945 246.830536</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>123.907379 76.262398 20.558071 205.559677 95.548645 65.275856 109.577194 0.481698 19.247263 195.486435 32.104111 221.300949 123.594421 199.748001 262.005524 38.350010 102.663223 154.183563 92.791359 193.864258
+			</dihe0>
+		</run>
+		<run id="13">
+			<free_NRG_binding>   -6.24</free_NRG_binding>
+			<final_intermol_NRG> -12.21</final_intermol_NRG>
+			<internal_ligand_NRG>-9.28</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>16.235385 7.262820 3.483639</tran0>
+			<axisangle0>-0.40950578 -0.58789232 0.69763001 99.756882</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>83.896324 88.033051 25.324131 207.472885 90.348404 35.031181 111.560738 231.082504 348.460785 191.612320 28.829174 17.208149 193.007217 200.152847 227.055557 288.608948 188.489609 41.588657 211.504166 243.135818
+			</dihe0>
+		</run>
+		<run id="18">
+			<free_NRG_binding>   -6.24</free_NRG_binding>
+			<final_intermol_NRG> -12.21</final_intermol_NRG>
+			<internal_ligand_NRG>-9.36</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>12.936652 10.734025 6.995249</tran0>
+			<axisangle0>0.88712979 -0.40986541 -0.21215815 66.599976</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>106.440826 83.300255 47.999207 219.635315 86.506866 17.266403 124.931480 338.875275 216.290512 240.277832 30.660574 203.135284 17.942795 104.372795 286.678772 83.309776 73.321632 353.727966 312.061615 137.609222
+			</dihe0>
+		</run>
+		<run id="8">
+			<free_NRG_binding>   -6.22</free_NRG_binding>
+			<final_intermol_NRG> -12.19</final_intermol_NRG>
+			<internal_ligand_NRG>-9.37</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>11.840374 9.854660 4.591850</tran0>
+			<axisangle0>-0.00034782 0.00212003 0.99999769 32.608978</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>96.791252 89.039345 46.860237 203.752106 95.455582 23.471502 127.059441 339.640320 215.822571 239.705902 31.052925 62.625965 79.060890 223.874496 255.258865 5.288472 308.487091 19.935612 219.611267 245.481400
+			</dihe0>
+		</run>
+		<run id="44">
+			<free_NRG_binding>   -6.21</free_NRG_binding>
+			<final_intermol_NRG> -12.18</final_intermol_NRG>
+			<internal_ligand_NRG>-9.52</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>13.107639 8.709204 2.106499</tran0>
+			<axisangle0>0.60543537 0.34718033 -0.71618003 321.689148</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>92.017784 89.964432 45.644348 203.869934 98.108582 21.770065 124.417580 342.370148 218.040039 242.296127 30.731285 328.345856 326.454376 241.483826 354.276489 90.774155 331.697510 250.472351 95.221169 272.819702
+			</dihe0>
+		</run>
+		<run id="24">
+			<free_NRG_binding>   -6.20</free_NRG_binding>
+			<final_intermol_NRG> -12.17</final_intermol_NRG>
+			<internal_ligand_NRG>-9.46</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>14.428994 10.797855 3.956014</tran0>
+			<axisangle0>-0.85161469 -0.49765293 0.16460251 12.355020</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>81.644524 94.278366 45.415516 209.877029 97.079201 20.837734 123.163078 341.235687 219.482300 240.711655 31.535402 19.358053 155.526535 285.923889 168.670837 9.198657 134.936920 285.367279 115.021332 248.727432
+			</dihe0>
+		</run>
+		<run id="32">
+			<free_NRG_binding>   -6.14</free_NRG_binding>
+			<final_intermol_NRG> -12.11</final_intermol_NRG>
+			<internal_ligand_NRG>-9.15</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>8.994567 8.865860 -0.706382</tran0>
+			<axisangle0>-0.19458592 -0.37508701 0.90633661 46.572582</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>343.400024 153.831543 23.055876 216.580032 221.170746 34.427052 117.464157 358.363770 2.374561 206.030380 33.478893 77.874802 65.401237 13.010084 209.711044 53.404190 2.885223 320.197021 81.000648 291.320312
+			</dihe0>
+		</run>
+		<run id="7">
+			<free_NRG_binding>   -5.93</free_NRG_binding>
+			<final_intermol_NRG> -11.89</final_intermol_NRG>
+			<internal_ligand_NRG>-9.06</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>12.407534 13.843522 11.088090</tran0>
+			<axisangle0>-0.14210348 -0.87064512 -0.47093915 3.778573</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>93.043106 91.097733 13.575354 205.426773 97.664467 23.289066 119.222046 237.686569 345.543152 184.557007 33.320671 163.240585 3.503511 72.568123 41.779705 341.424591 109.576637 231.169647 48.060135 132.156799
+			</dihe0>
+		</run>
+		<run id="40">
+			<free_NRG_binding>   -5.92</free_NRG_binding>
+			<final_intermol_NRG> -11.88</final_intermol_NRG>
+			<internal_ligand_NRG>-9.07</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>6.297898 9.151134 13.923533</tran0>
+			<axisangle0>0.55658798 -0.78832859 -0.26219812 233.919449</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>97.697243 92.477852 8.591083 204.010025 106.251541 39.124107 108.210892 240.258270 343.621857 181.976273 34.957253 234.472076 84.776970 253.119858 167.383133 72.579819 134.191406 317.592377 33.195156 313.672821
+			</dihe0>
+		</run>
+		<run id="9">
+			<free_NRG_binding>   -5.87</free_NRG_binding>
+			<final_intermol_NRG> -11.83</final_intermol_NRG>
+			<internal_ligand_NRG>-9.69</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>7.850465 10.535809 12.084834</tran0>
+			<axisangle0>-0.49342880 0.86547691 0.08647389 88.367401</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>101.915062 80.856468 45.965626 205.198090 86.262566 20.708725 125.873619 342.873627 221.606293 237.565735 28.231215 227.155426 125.845131 315.920715 6.807322 190.586060 110.324303 10.959047 39.625530 223.504608
+			</dihe0>
+		</run>
+		<run id="1">
+			<free_NRG_binding>   -5.85</free_NRG_binding>
+			<final_intermol_NRG> -11.81</final_intermol_NRG>
+			<internal_ligand_NRG>-8.87</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>9.427191 8.867411 8.514358</tran0>
+			<axisangle0>-0.20519850 -0.09960288 0.97363897 57.201370</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>86.303612 96.936485 43.254971 224.242477 84.786873 31.108723 121.288162 343.249756 214.222610 245.648315 30.493933 37.200672 340.463959 20.445724 16.144037 280.270538 261.187866 272.631622 143.327408 54.632599
+			</dihe0>
+		</run>
+		<run id="16">
+			<free_NRG_binding>   -5.82</free_NRG_binding>
+			<final_intermol_NRG> -11.79</final_intermol_NRG>
+			<internal_ligand_NRG>-8.59</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>7.952758 4.837562 13.582502</tran0>
+			<axisangle0>0.21599078 0.14511144 0.96555199 138.751602</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>108.675133 91.489952 48.807247 203.483490 83.440437 29.184237 128.878540 337.769897 205.479019 247.472702 30.991938 214.732056 351.915009 358.888733 91.852020 17.459532 170.145599 334.944519 306.992523 323.350098
+			</dihe0>
+		</run>
+		<run id="27">
+			<free_NRG_binding>   -5.81</free_NRG_binding>
+			<final_intermol_NRG> -11.78</final_intermol_NRG>
+			<internal_ligand_NRG>-9.83</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>7.527212 9.649572 12.102163</tran0>
+			<axisangle0>0.49689629 -0.73216403 -0.46586468 289.820038</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>92.938446 81.547455 46.959286 205.192001 85.030426 20.297026 125.171791 340.591644 224.830536 234.902985 25.862494 218.668015 118.152046 311.763580 41.126514 210.129639 83.404732 228.659912 354.693634 45.213600
+			</dihe0>
+		</run>
+		<run id="12">
+			<free_NRG_binding>   -5.81</free_NRG_binding>
+			<final_intermol_NRG> -11.78</final_intermol_NRG>
+			<internal_ligand_NRG>-9.74</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>13.064850 12.549434 10.954431</tran0>
+			<axisangle0>-0.31166490 0.46152619 -0.83057725 28.996616</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>100.504677 85.066452 45.873898 204.137390 85.782158 20.190203 125.919479 342.135895 218.591949 241.155991 29.469975 204.644012 347.742218 283.644501 137.787018 264.284393 346.521759 276.919220 289.926300 88.283821
+			</dihe0>
+		</run>
+		<run id="21">
+			<free_NRG_binding>   -5.77</free_NRG_binding>
+			<final_intermol_NRG> -11.74</final_intermol_NRG>
+			<internal_ligand_NRG>-9.37</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>6.847230 11.785602 14.503259</tran0>
+			<axisangle0>0.47949568 -0.87038704 -0.11184939 207.597366</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>90.069229 91.435997 15.506922 206.276169 93.307465 19.952084 121.965668 236.935471 346.339172 185.133804 33.576065 322.587738 97.887810 117.624374 240.094711 24.564764 136.818283 24.669077 195.891205 312.430237
+			</dihe0>
+		</run>
+		<run id="47">
+			<free_NRG_binding>   -5.70</free_NRG_binding>
+			<final_intermol_NRG> -11.67</final_intermol_NRG>
+			<internal_ligand_NRG>-9.72</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>10.566926 7.670725 6.951308</tran0>
+			<axisangle0>-0.55814165 0.10350325 -0.82326483 294.781677</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>119.488632 82.498840 48.516438 31.071653 92.805176 20.651154 126.469414 339.579346 210.549911 244.954391 32.193302 209.679184 26.212933 219.426407 331.243774 220.681076 345.732758 234.642487 74.543282 237.527618
+			</dihe0>
+		</run>
+		<run id="19">
+			<free_NRG_binding>   -5.46</free_NRG_binding>
+			<final_intermol_NRG> -11.43</final_intermol_NRG>
+			<internal_ligand_NRG>-9.70</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>12.808751 10.565756 11.375729</tran0>
+			<axisangle0>-0.20340885 0.89470883 0.39764426 95.333885</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>87.399811 75.228477 37.122837 27.278200 90.052773 47.819004 116.276375 18.371399 37.292458 223.088074 28.675957 59.132153 122.215813 234.612854 358.037170 293.695160 230.897507 247.556015 265.681732 17.407730
+			</dihe0>
+		</run>
+		<run id="30">
+			<free_NRG_binding>   -5.07</free_NRG_binding>
+			<final_intermol_NRG> -11.03</final_intermol_NRG>
+			<internal_ligand_NRG>-9.93</internal_ligand_NRG>
+			<torsonial_free_NRG> 5.97</torsonial_free_NRG>
+			<tran0>10.112814 12.427088 7.746190</tran0>
+			<axisangle0>0.38686469 -0.74627167 0.54167731 224.095688</axisangle0>
+			<ndihe>20</ndihe>
+			<dihe0>73.302200 94.794899 46.276340 32.366871 89.509926 22.425783 126.968895 340.320404 222.790787 234.599289 28.528786 355.584717 99.347366 126.482559 22.497639 254.186844 236.964645 26.810612 293.542755 209.645599
+			</dihe0>
+		</run>
+	</runs>
+	<result>
+		<clustering_histogram>
+			<cluster cluster_rank="1" lowest_binding_energy="-7.75" run="33" mean_binding_energy="-7.28" num_in_clus="3" />
+			<cluster cluster_rank="2" lowest_binding_energy="-7.60" run="34" mean_binding_energy="-7.22" num_in_clus="6" />
+			<cluster cluster_rank="3" lowest_binding_energy="-7.45" run="26" mean_binding_energy="-6.62" num_in_clus="16" />
+			<cluster cluster_rank="4" lowest_binding_energy="-7.08" run="37" mean_binding_energy="-6.61" num_in_clus="9" />
+			<cluster cluster_rank="5" lowest_binding_energy="-6.89" run="3" mean_binding_energy="-6.28" num_in_clus="5" />
+			<cluster cluster_rank="6" lowest_binding_energy="-6.49" run="48" mean_binding_energy="-6.49" num_in_clus="1" />
+			<cluster cluster_rank="7" lowest_binding_energy="-6.24" run="13" mean_binding_energy="-5.85" num_in_clus="2" />
+			<cluster cluster_rank="8" lowest_binding_energy="-5.93" run="7" mean_binding_energy="-5.87" num_in_clus="3" />
+			<cluster cluster_rank="9" lowest_binding_energy="-5.87" run="9" mean_binding_energy="-5.64" num_in_clus="4" />
+			<cluster cluster_rank="10" lowest_binding_energy="-5.82" run="16" mean_binding_energy="-5.82" num_in_clus="1" />
+		</clustering_histogram>
+		<rmsd_table>
+			<run rank="1" sub_rank="1" run="33" binding_energy="-7.75" cluster_rmsd="0.00" reference_rmsd="3.88" />
+			<run rank="1" sub_rank="2" run="23" binding_energy="-7.31" cluster_rmsd="1.92" reference_rmsd="2.79" />
+			<run rank="1" sub_rank="3" run="29" binding_energy="-6.78" cluster_rmsd="0.97" reference_rmsd="2.93" />
+			<run rank="2" sub_rank="1" run="34" binding_energy="-7.60" cluster_rmsd="0.00" reference_rmsd="2.76" />
+			<run rank="2" sub_rank="2" run="4" binding_energy="-7.32" cluster_rmsd="0.54" reference_rmsd="2.76" />
+			<run rank="2" sub_rank="3" run="38" binding_energy="-7.26" cluster_rmsd="1.93" reference_rmsd="1.84" />
+			<run rank="2" sub_rank="4" run="28" binding_energy="-7.20" cluster_rmsd="0.54" reference_rmsd="2.69" />
+			<run rank="2" sub_rank="5" run="10" binding_energy="-7.13" cluster_rmsd="1.72" reference_rmsd="1.91" />
+			<run rank="2" sub_rank="6" run="35" binding_energy="-6.82" cluster_rmsd="1.87" reference_rmsd="1.83" />
+			<run rank="3" sub_rank="1" run="26" binding_energy="-7.45" cluster_rmsd="0.00" reference_rmsd="5.06" />
+			<run rank="3" sub_rank="2" run="6" binding_energy="-6.95" cluster_rmsd="1.08" reference_rmsd="4.96" />
+			<run rank="3" sub_rank="3" run="46" binding_energy="-6.95" cluster_rmsd="1.26" reference_rmsd="5.04" />
+			<run rank="3" sub_rank="4" run="22" binding_energy="-6.91" cluster_rmsd="1.19" reference_rmsd="5.01" />
+			<run rank="3" sub_rank="5" run="39" binding_energy="-6.81" cluster_rmsd="1.48" reference_rmsd="4.57" />
+			<run rank="3" sub_rank="6" run="14" binding_energy="-6.64" cluster_rmsd="1.34" reference_rmsd="5.03" />
+			<run rank="3" sub_rank="7" run="20" binding_energy="-6.61" cluster_rmsd="1.47" reference_rmsd="4.68" />
+			<run rank="3" sub_rank="8" run="2" binding_energy="-6.59" cluster_rmsd="1.54" reference_rmsd="4.73" />
+			<run rank="3" sub_rank="9" run="36" binding_energy="-6.59" cluster_rmsd="1.50" reference_rmsd="4.52" />
+			<run rank="3" sub_rank="10" run="49" binding_energy="-6.48" cluster_rmsd="1.65" reference_rmsd="5.20" />
+			<run rank="3" sub_rank="11" run="41" binding_energy="-6.44" cluster_rmsd="1.29" reference_rmsd="5.13" />
+			<run rank="3" sub_rank="12" run="50" binding_energy="-6.44" cluster_rmsd="1.26" reference_rmsd="5.10" />
+			<run rank="3" sub_rank="13" run="25" binding_energy="-6.38" cluster_rmsd="1.29" reference_rmsd="5.18" />
+			<run rank="3" sub_rank="14" run="43" binding_energy="-6.32" cluster_rmsd="1.52" reference_rmsd="4.84" />
+			<run rank="3" sub_rank="15" run="15" binding_energy="-6.30" cluster_rmsd="1.26" reference_rmsd="5.04" />
+			<run rank="3" sub_rank="16" run="32" binding_energy="-6.14" cluster_rmsd="1.38" reference_rmsd="5.03" />
+			<run rank="4" sub_rank="1" run="37" binding_energy="-7.08" cluster_rmsd="0.00" reference_rmsd="2.06" />
+			<run rank="4" sub_rank="2" run="17" binding_energy="-7.08" cluster_rmsd="1.58" reference_rmsd="1.71" />
+			<run rank="4" sub_rank="3" run="45" binding_energy="-6.97" cluster_rmsd="1.38" reference_rmsd="1.95" />
+			<run rank="4" sub_rank="4" run="5" binding_energy="-6.87" cluster_rmsd="1.32" reference_rmsd="1.89" />
+			<run rank="4" sub_rank="5" run="31" binding_energy="-6.76" cluster_rmsd="1.59" reference_rmsd="1.67" />
+			<run rank="4" sub_rank="6" run="42" binding_energy="-6.50" cluster_rmsd="1.98" reference_rmsd="2.81" />
+			<run rank="4" sub_rank="7" run="8" binding_energy="-6.22" cluster_rmsd="1.98" reference_rmsd="2.80" />
+			<run rank="4" sub_rank="8" run="24" binding_energy="-6.20" cluster_rmsd="1.99" reference_rmsd="2.85" />
+			<run rank="4" sub_rank="9" run="1" binding_energy="-5.85" cluster_rmsd="1.76" reference_rmsd="2.21" />
+			<run rank="5" sub_rank="1" run="3" binding_energy="-6.89" cluster_rmsd="0.00" reference_rmsd="3.87" />
+			<run rank="5" sub_rank="2" run="11" binding_energy="-6.37" cluster_rmsd="1.96" reference_rmsd="2.84" />
+			<run rank="5" sub_rank="3" run="18" binding_energy="-6.24" cluster_rmsd="1.81" reference_rmsd="3.49" />
+			<run rank="5" sub_rank="4" run="44" binding_energy="-6.21" cluster_rmsd="1.96" reference_rmsd="2.90" />
+			<run rank="5" sub_rank="5" run="47" binding_energy="-5.70" cluster_rmsd="1.53" reference_rmsd="3.32" />
+			<run rank="6" sub_rank="1" run="48" binding_energy="-6.49" cluster_rmsd="0.00" reference_rmsd="8.04" />
+			<run rank="7" sub_rank="1" run="13" binding_energy="-6.24" cluster_rmsd="0.00" reference_rmsd="6.99" />
+			<run rank="7" sub_rank="2" run="19" binding_energy="-5.46" cluster_rmsd="1.83" reference_rmsd="6.71" />
+			<run rank="8" sub_rank="1" run="7" binding_energy="-5.93" cluster_rmsd="0.00" reference_rmsd="5.90" />
+			<run rank="8" sub_rank="2" run="40" binding_energy="-5.92" cluster_rmsd="0.57" reference_rmsd="5.97" />
+			<run rank="8" sub_rank="3" run="21" binding_energy="-5.77" cluster_rmsd="0.78" reference_rmsd="5.81" />
+			<run rank="9" sub_rank="1" run="9" binding_energy="-5.87" cluster_rmsd="0.00" reference_rmsd="6.69" />
+			<run rank="9" sub_rank="2" run="27" binding_energy="-5.81" cluster_rmsd="0.31" reference_rmsd="6.74" />
+			<run rank="9" sub_rank="3" run="12" binding_energy="-5.81" cluster_rmsd="0.60" reference_rmsd="6.91" />
+			<run rank="9" sub_rank="4" run="30" binding_energy="-5.07" cluster_rmsd="0.86" reference_rmsd="6.82" />
+			<run rank="10" sub_rank="1" run="16" binding_energy="-5.82" cluster_rmsd="0.00" reference_rmsd="6.52" />
+		</rmsd_table>
+	</result>
+</autodock_gpu>

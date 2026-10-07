@@ -1,0 +1,63 @@
+# ==============================
+# Large binaries / executables
+# ==============================
+gnina
+*.exe
+*.bin
+
+# ==============================
+# Large raw datasets / archives
+# ==============================
+coconut_csv-10-2026.zip
+top_5000_3D.sdf
+
+# ==============================
+# GNINA batch raw outputs
+# ==============================
+gnina_batch_*.sdf
+batches/
+
+# ==============================
+# Nested external repository
+# NCATS hERG-ML is documented separately
+# ==============================
+herg-ml/
+
+# ==============================
+# Python cache
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==============================
+# Temporary / test outputs
+# ==============================
+*_test*.sdf
+*_test*.csv
+*.tmp
+*.temp
+
+# ==============================
+# OS / editor files
+# ==============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==============================
+# Secrets / credentials
+# ==============================
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*
+
+# ==============================
+# Local logs
+# ==============================
+*.log
