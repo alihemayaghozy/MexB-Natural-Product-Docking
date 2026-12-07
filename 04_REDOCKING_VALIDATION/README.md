@@ -20,20 +20,34 @@ The redocking was performed using GNINA.
 
 The docking search region was centered around the experimentally observed CA7 binding site.
 
-## Validation Metric
+## Validation Metrics
 
-The primary validation metric was heavy-atom RMSD between the experimentally observed CA7 structure and the computationally redocked pose.
+A total of 20 valid redocked pose records were evaluated against the experimental CA7 reference.
 
-The best redocked pose reproduced the experimental ligand orientation with an RMSD below 1 Å.
+All 20 poses showed a full chirality-aware chemical match with the reference ligand.
 
-A representative GNINA pose showed an RMSD of approximately 1.23 Å, while the best-matching pose showed an RMSD of approximately 0.97 Å.
+Two poses achieved a raw heavy-atom RMSD of 2.0 Å or less.
+
+- Best raw RMSD: 1.1786 Å
+- Best aligned RMSD: 0.9739 Å
+- Poses with raw RMSD <= 2.0 Å: 2/20
+- Chemical matching failures: 0
+- Processing errors: 0
+
+Raw RMSD was calculated without superimposing the ligand coordinates and therefore evaluates pose reproduction in the receptor coordinate frame.
+
+Aligned RMSD was calculated after optimal rigid-body alignment and describes ligand conformational similarity independently of its original placement in the receptor.
 
 ## Conclusion
 
-The CA7 redocking reproduced the experimentally observed binding orientation with sub-angstrom RMSD for the best-matching pose.
+The redocking assessment confirmed chemical identity and stereochemical consistency across all 20 evaluated poses.
 
-Therefore, the docking setup was considered suitable for proceeding to the virtual screening stage.
+However, only two poses achieved a raw heavy-atom RMSD of 2.0 Å or less. The best raw RMSD was 1.1786 Å, while the best aligned RMSD was 0.9739 Å.
+
+These results provide evidence of pose reproducibility for selected GNINA solutions, but should not be interpreted as uniformly successful pose recovery across all generated poses.
 
 ## Scientific Note
 
-Redocking validation supports the geometric reproducibility of the docking protocol but does not by itself establish biological activity for newly screened compounds.
+The 2.0 Å RMSD threshold is a commonly used practical benchmark, not a universal criterion.
+
+Redocking validation supports the geometric reproducibility of the docking protocol but does not establish biological activity for newly screened compounds. Experimental validation remains necessary.

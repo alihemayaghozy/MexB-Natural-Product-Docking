@@ -89,8 +89,19 @@ Experimental validation is required to confirm MexB inhibition and the safety pr
 
 Software versions, computational environments, scripts, input structures, and selected results are documented throughout the repository.
 
-## Status
+## Project Status
 
-This is an ongoing research project.
+This repository presents a curated computational investigation
+of natural-product candidates targeting the MexB efflux pump
+of *Pseudomonas aeruginosa*.
 
-The repository is currently private while the computational analysis and experimental validation strategy are being developed.
+The current work includes structure preparation, molecular
+docking, redocking validation, candidate prioritization,
+provenance assessment, and computational ADMET/toxicity
+evaluation.
+
+All findings are computational predictions and require
+experimental validation before any conclusions can be drawn
+about MexB inhibition, antibacterial activity, or safety.
+
+The repository is maintained as an ongoing research project.

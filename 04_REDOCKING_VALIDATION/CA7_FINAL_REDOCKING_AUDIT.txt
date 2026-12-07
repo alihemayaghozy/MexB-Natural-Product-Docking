@@ -1,0 +1,25 @@
+CA7 FINAL REDOCKING AUDIT
+========================
+Reference: /home/ali_ghozy/docking_project/mexb_chainB/03_STRUCTURE_PREPARATION/CA7_reference.sdf
+Poses: /home/ali_ghozy/docking_project/mexb_chainB/04_REDOCKING_VALIDATION/gnina_CA7_redock.sdf
+Valid pose records audited: 20
+Reference heavy atoms: 36
+Poses with full chirality-aware chemical match: 20
+Matched poses with raw RMSD <= 2.0 A: 2
+Unmatched/failed poses: 0
+Processing errors: 0
+
+Interpretation:
+- Raw RMSD compares coordinates without superposition.
+- Aligned RMSD compares after optimal rigid-body alignment.
+- The 2.0 A threshold is a common practical redocking benchmark,
+  not proof of biological inhibition or a universal pass criterion.
+- A chemical match confirms compatible molecular graph/stereochemistry
+  under this mapping; inspect the CSV for each pose and its scores.
+- This audit does not rerun docking and does not modify source SDF files.
+
+CSV report: /home/ali_ghozy/docking_project/mexb_chainB/04_REDOCKING_VALIDATION/CA7_FINAL_REDOCKING_AUDIT.csv
+
+SUMMARY: All 20 valid poses were processed; all match the reference
+chemically with stereochemistry considered, and at least one pose
+has raw RMSD <= 2.0 A. Review individual rows before closing validation.
